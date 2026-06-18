@@ -4,9 +4,8 @@
 
 **Status:** Complete
 
-**Instructor:** Gr. Reza Ghanbari
+**Instructor:** Dr. Reza Ghanbari
 
-This repository contains two Python projects focused on algorithm design and problem solving. One project implements a grid-based treasure hunt solver that compares greedy and dynamic programming strategies, while the other builds an interactive Wordle-style word solver using constraint updates and backtracking-based candidate generation.
 
 ---
 
